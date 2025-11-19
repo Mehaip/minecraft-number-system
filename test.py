@@ -11,7 +11,7 @@ mc.postToChat("code ran successfully!")
 def get_block(length) ->int: 
     if length == 5:
         print("emerald")
-        return block.EMERALD_BLOCK.id
+        return 133
     elif length == 4:
         print("diamond")
         return block.DIAMOND_BLOCK.id
@@ -59,13 +59,15 @@ def convert_number_to_structure(num):
         base_y = base_y + no_of_blocks 
         i-=1
 
+def sum_of_two_numbers(a, b):
     
 
 
 build_platform()
 
-convert_number_to_structure(123)
-mc.postToChat(f"123+939=1061")
+convert_number_to_structure(64123)
+
+sum_of_two_numbers(123,123)
 
 
 
